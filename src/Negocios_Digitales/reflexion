@@ -1,0 +1,26 @@
+1. ¿Qué diferencia existe entre una clase y un objeto?
+La clase es el molde o plantilla que define qué datos y acciones tendrá algo. El objeto es un ejemplar concreto creado a partir de ese molde, como dispositivo1 a partir de Dispositivo.
+
+2. ¿Qué representa un atributo?
+Una característica o dato del objeto, como nombre, tipo o activo.
+
+3. ¿Qué representa un método?
+Una acción o comportamiento que el objeto puede realizar, como mostrarInformacion().
+
+4. ¿Qué significa public?
+Que el atributo o método se puede usar desde cualquier otra clase, siempre que la clase que lo contiene también sea accesible.
+
+5. ¿Qué observaste cuando un atributo o método no tenía modificador?
+Que se puede usar normalmente desde Main porque ambas clases están en el mismo paquete. Este es el acceso por defecto (package-private): desde otro paquete no se podría acceder.
+
+6. ¿Cada objeto conserva sus propios valores?
+Sí. Cada objeto tiene su propia copia de los atributos no estáticos, así que cambiar uno de dispositivo1 no altera dispositivo2.
+
+7. ¿Puede un mismo método producir resultados diferentes según el objeto que lo ejecute?
+Sí, porque el método trabaja con los datos del objeto que lo llama. mostrarInformacion() imprime un nombre distinto para cada dispositivo.
+
+8. ¿Qué elementos representan datos?
+Los atributos.
+
+9. ¿Qué elementos representan comportamiento?
+Los métodos.

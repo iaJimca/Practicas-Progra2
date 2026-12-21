@@ -1,0 +1,11 @@
+1. ¿Cuáles atributos son public?
+nombre y precio.
+
+2. ¿Cuáles tienen acceso por defecto?
+categoria y disponible.
+
+3. ¿Qué diferencia observas entre ambos tipos de declaración?
+Los public llevan la palabra escrita y se pueden usar desde clases de cualquier paquete. Los de acceso por defecto no llevan ningún modificador y solo se pueden usar desde clases del mismo paquete. Si Main está en el mismo paquete que Producto, en la práctica no notarás diferencia.
+
+4. ¿Qué ocurre con los otros productos cuando modificas uno?
+No cambian, porque cada objeto tiene su propia copia de los atributos. Si pones producto1.cambiarDisponibilidad(false), producto2 y producto3 conservan su disponibilidad.
